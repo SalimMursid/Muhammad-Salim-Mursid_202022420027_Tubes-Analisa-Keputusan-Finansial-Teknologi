@@ -1,0 +1,1 @@
+# Muhammad-Salim-Mursid_202022420027_Tubes-Analisa-Keputusan-Finansial-Teknologi
